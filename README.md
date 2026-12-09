@@ -2,11 +2,13 @@
 
 ## 🚀 Desenvolvimento de Software | Gestão Ágil  
 
-Sou natural de Salvador – BA e atualmente curso **Engenharia da Computação** na Universidade SENAI Cimatec.  
+Sou natural de Salvador – BA e atualmente curso **Engenharia da Computação** na Universidade SENAI Cimatec.
 
-Tenho grande interesse em **Tecnologia, Programação, Robótica e Inteligência Artificial**, além de forte interesse em **Gestão de Projetos e metodologias ágeis**.  
+Tenho grande interesse em **Tecnologia, Programação, Robótica e Inteligência Artificial**, além de forte interesse em **Gestão de Projetos e metodologias ágeis**.
 
-Busco constantemente evolução técnica e profissional, desenvolvendo soluções tecnológicas eficientes.
+Selecionado e renomado como **Embaixador Estudantil do Google 2026**, representando a iniciativa na comunidade acadêmica e promovendo o compartilhamento de conhecimentos, ferramentas e soluções tecnológicas do ecossistema Google, incluindo o Google Gemini e suas integrações, NotebookLM e a tecnologia de Computação em Nuvem da Google, o Google Cloud.
+
+Busco constantemente evolução técnica e profissional, desenvolvendo soluções tecnológicas eficientes e explorando novas oportunidades de aprendizado e inovação.
 
 ---
 
